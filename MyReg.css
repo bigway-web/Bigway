@@ -1,0 +1,62 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: teal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 200px;
+}
+form{
+    background-color: #e0ffff;
+    padding: 25px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    width: 350px;
+}
+legend{
+    text-align: center;
+    color: #004d4d;
+    margin-bottom: 20px;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="data"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    transition: all 0.3 ease;
+}
+input:focus{
+    border-color: #00796b;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 121, 107, 0.4);
+}
+input[type="checkbox"]{
+    margin-right: 8px;
+    transform: scale(1.2);
+}
+button, input[type="submit"]{
+    width: 100%;
+    background-color: white;
+    color: teal;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3 ease;
+}
+button:hover,
+input[type="submit"]:hover{
+    background-color: teal;
+}
+.checkbox-label{
+    font-size: 14px;
+    color: #004d4d;
+}

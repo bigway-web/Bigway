@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="Student Details.html" target="_blank" method="post">
+        <fieldset>
+        <legend>Student Details</legend>
+        Select your choice<input list="Cars">
+        <datalist id="Cars">
+            <option value="Auid">
+            <option value="Lexus">
+            <option value="Honda">
+            <option value="Benz">
+            <option value="Ferrari">
+                <option value="Lambo">
+        </datalist> <br><br>
+        <label for="Firstname">First name:</label>
+        <input type="text" name="Firstname" id="Firstname" required> <br><br>
+        <label for="Lastname">Last Name:</label>
+        <input type="text" name="Lastname" id="Lastname" required> <br><br>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" required><br><br>
+        <label for="Age">Age:</label>
+        <input type="number" name="Age" id="Age"><br><br>
+        <label for="Course">Select your Course of study:</label>
+        <input type="radio" name="Course" id="Course" required>HTML: 
+        <input type="radio" name="Course" id="Course" required>CSS: 
+        <input type="radio" name="Course" id="Course" required>JAVA: <br><br>
+        <label for="Detail">Do you fill the above details correctly?</label>
+        <input type="checkbox" name="Detail" id="Detail"> Yes
+        <input type="checkbox" name="Detail" id="Detail"> No <br><br>
+        <label for="Passport">Upload your passport</label><br>
+        <input type="file" name="Passport" id="Passport"> <br><br>
+        <input type="text" name="Fullname" id="Fullname" placeholder="Fullname"> <br><br>
+        <label for="cars">Choose your prefer Car Brand</label>
+        <select name="cars" id="cars">
+            <option value="volvo">Volvo</option>
+            <option value="audi">Audi</option>
+            <option value="camry">Camry</option>
+            <option value="lexus">Lexus</option>
+        </select> <br><br>
+        <textarea name="Description" id="" cols="30" rows="10" placeholder="Description"></textarea> <br><br>
+        <label for="passwword">Password</label>
+        <input type="Password" name="password" id="password" required maxlength="16"><br><br>
+        <button type="submit" onclick="window.alert('form submitted')">Submit</button> <br><br>
+        <input type="submit" value="Submit"><br><br>
+        <input type="submit" value="Submit"><br><br>
+        <button type="submit" onclick="window.alert('Done')">Submit</button><br>
+        <textarea name="Bio" id="Bio" cols="30" rows="10" placeholder="Bio"></textarea>
+
+    </fieldset>
+    </form>
+
+    </body>
+</html>

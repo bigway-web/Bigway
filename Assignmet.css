@@ -1,0 +1,97 @@
+body{
+    font-family: sans-serif;
+    background-color: rgb(190, 183, 183);
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    height: 100vh;
+    margin: 0;
+}
+ul, li a{
+    text-decoration: none;
+    list-style-type: none;
+    display: flex;
+    margin: 5px;
+    padding: 10px;
+    color: rgb(14, 13, 13);
+}
+a:hover{
+    box-shadow: 0 3px 4px rgba(243, 9, 9, 0.15);
+    background-color:white;
+    color: teal;
+}
+ol{
+    list-style-type: none;
+    color: black;
+    display:inline-flex;
+    margin: 5px;
+    padding: 10px;
+}
+/* Card Container */
+.card{
+    background-color: rgb(222, 230, 230);
+    width: 300px;
+    height: fit-content;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgpa(0, 0, 0, 0.2);
+    text-align: center;
+    transition: all 0.5s ease;
+    margin: 100px;
+    cursor: auto;
+}
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+.card h2{
+    margin: 10px 0 5px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #080808;
+}
+.card p.role{
+    font-size: 0.95rem;
+    color: #797575;
+    margin: 0 0 8px;
+}
+.card p.quote{
+    font-style: italic;
+    color: #444;
+    margin-bottom: 15px;
+}
+.social-icons{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.social-icons a{
+    color: #333;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.social-icons i:hover{
+    color: #0077b5;
+}
+.card button {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.card button:hover{
+    background-color: #6d5454;
+}

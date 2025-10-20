@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Detail</title>
+<style>
+    body{
+        background: fixed;
+        background-color: teal;
+        font-size: 14px;
+        padding: 0px;
+        border: 2px solid white;
+        border-radius: 500px;
+        white-space: 2;
+        text-align: center;
+    }
+</style>
+</head>
+<body><br><br><br>
+    <form action="Form.html" target="_blank" method="post">
+        <input type="text" name="Firstname" id="Firstname" placeholder="Firstname"><br>
+        <input type="text" name="Lastname" id="Lastname" placeholder="Lastname"><br>
+        <input type="number" name="Age" id="Age" placeholder="Age"><br>
+        <input type="email" name="email" id="email" placeholder="Email"><br>
+        <input type="text" name="state" id="state" placeholder="State"><br>
+        <input type="text" name="LGA" id="LGA" placeholder="LGA"><br>
+        <input type="number" name="NIN" id="NIN" placeholder="NIN" required><br>
+        <textarea name="Bio" id="Bio" cols="30" rows="10" placeholder="Bio"></textarea><br>
+        <label for="Course">Select your prefer course</label>
+        <input type="radio" name="Course" id="Course">HTML
+        <input type="radio" name="Course" id="Course">CSS
+        <input type="radio" name="Course" id="Course">JAVA <br>
+        Select your Choice<input list="Cars">
+        <datalist id="Cars">
+            <option value="Lexus">
+            <option value="Ferrari">
+            <option value="GLE">
+            <option value="AMG">
+            <option value="Benz">
+            <option value="Camaro">
+            <option value="Porshe">
+        </datalist><br>
+        <label for="text">Select your prefer Gun type</label>
+        <select name="Gun" id="Gun">
+        <option value="Pistol">Pistol</option>
+        <option value="AK47">AK47</option>
+            <option value="SMG">SMG</option>
+            <option value="Amortank">Amortank</option>
+            <option value="Cock and shoot">Cock and Shoot</option>
+            <option value="Double baren">Double baren</option>
+        </select><br>
+        <label for="Detail">Are you sure all the above details are correct</label> <br>
+        <input type="checkbox" name="Yes" id="Yes">Yes 
+        <input type="checkbox" name="No" id="No">No <br>
+        <label for="Passport">Upload your passport</label>
+        <input type="file" name="Passport" id="Passport"> <br>
+        <button type="submit" onclick="window.alert(Successfully Submitted)">Submit</button>
+    </form>
+</body>
+</html>

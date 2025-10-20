@@ -1,0 +1,40 @@
+body{
+    background-color: rgba(20, 90, 30, 0.5);
+}
+
+div p{
+    background-image: url('My\ Pic\ 1.jpg');
+}
+
+.p{
+    color: teal; width: 100px;
+}
+
+p:hover {
+    color: red;
+}
+.container{
+    background-color: teal;
+    padding: 100px;
+
+}
+
+.contain{
+    background-color: black;
+    padding: 50px;
+   
+}
+.display{
+    display: flex;
+}
+.Grid{
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+    
+}
+.box{
+    background-color: blue;
+    padding: 20px;
+    margin: 10px;
+}

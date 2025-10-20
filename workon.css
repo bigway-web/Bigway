@@ -1,0 +1,151 @@
+body{
+    background-color: rgb(221, 235, 235);
+}
+button{
+    border: auto;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+}
+button:hover{
+    color: blue;
+    background-color: white;
+}
+.contain{
+    display: flex;
+}
+.Pot1{
+    background-color: rgb(226, 231, 231);
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.Pot2{
+    background-color: rgb(226, 231, 231);
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.Pot3{
+    background-color: rgb(226, 231, 231);
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.Pot4{
+    background-color: rgb(226, 231, 231);
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.Pot5{
+    background-color: rgb(226, 231, 231);
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.Pot6{
+    background-color: rgb(226, 231, 231);
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.contain2{
+    display: flex;
+}
+.Pot7{
+    background-color: rgb(226, 231, 231);
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.Pot8{
+    background-color: rgb(226, 231, 231);
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.Pot9{
+    background-color: rgb(226, 231, 231);
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.Pot10{
+    background-color: rgb(226, 231, 231);
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.Pot11{
+    background-color: rgb(226, 231, 231);
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.Pot12{
+    background-color: rgb(226, 231, 231);
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+table{
+    border: 2px solid rgb(98, 173, 98);
+    border-collapse: collapse;
+    padding: 20px;
+    margin: 20px;
+    width: 100px;
+    height: 100px;
+    border-top-left-radius: 100px;
+    border-top-right-radius: 100px;
+}
+th {
+    background-color:green;
+    border: 2px solid green;
+    border-collapse: collapse;
+    padding: 10px;
+    margin: 5px;
+    }
+td{
+    border-collapse: collapse;
+    padding: 10px;
+    margin: 5px;
+}
